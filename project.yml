@@ -1,0 +1,29 @@
+name: HealthImporter
+options:
+  bundleIdPrefix: com.example
+targets:
+  HealthImporter:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Sources
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: 健康导入
+        NSHealthShareUsageDescription: 导入健康数据
+        NSHealthUpdateUsageDescription: 导入健康数据
+        UILaunchStoryboardName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    entitlements:
+      path: Sources/HealthImporter.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.healthimporter
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: NO
